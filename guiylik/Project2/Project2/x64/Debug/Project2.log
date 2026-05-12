@@ -1,0 +1,11 @@
+﻿C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(551,5): warning MSB8028: промежуточный каталог (x64\Debug\) содержит файлы, которые используются совместно с другим проектом (Project2.vcxproj).  Это может привести к ошибкам очистки и перестроения.
+  main.cpp
+M:\git\Coursework1\guiylik\Project2\Project2\writeDataBuy.h(134,16): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  (компиляция исходного файла "main.cpp")
+  
+M:\git\Coursework1\guiylik\Project2\Project2\writeDataSale.h(127,25): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  (компиляция исходного файла "main.cpp")
+  
+M:\git\Coursework1\guiylik\Project2\Project2\takeDataInSample.h(51,1): warning C4715: takeDataInSample: значение возвращается не при всех путях выполнения
+  main.obj : обнаружен модуль MSIL; для MSIL последовательная компоновка отключена; выполняется полная компоновка
+  Project2.vcxproj -> M:\git\Coursework1\guiylik\Project2\x64\Debug\CourseWork.exe

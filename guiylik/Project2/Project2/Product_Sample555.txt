@@ -1,0 +1,11 @@
+id name count_on_one_pallet is_expiration_date shelf_life_days price_buy price_sale
+1 test 21 0 0 21 21
+2 test1 21 0 0 21 212
+3 test2 1 0 0 2 4
+4 a 123 1 321 3 21
+5 test7 123 1 312 312 123321
+6 GG 31 1 10 2 3
+7 Man 31 1 33 3 12
+8 TEST 2 1 1 1 2
+9 TEST_D 12 1 1 12 55
+10 TEST_D2 1 1 1 12.5 31.9
