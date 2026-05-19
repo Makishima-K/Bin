@@ -1,0 +1,2 @@
+id name width height floors capacity current_occupancy
+1 Test 10 10 2 200 74.6007

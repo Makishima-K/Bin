@@ -1,0 +1,7 @@
+id name count_on_one_pallet is_expiration_date shelf_life_days price_buy price_sale
+1 TestE 1 0 0 211.000000 125.000000
+2 SS 1 1 21 12 321
+3 MaxF 5 1 32 3.5 21.3
+4 Test3F 1 0 0 1.52 2.25
+5 AA 1 0 0 12 311
+6 JJ 12 1 -5 12 4132
